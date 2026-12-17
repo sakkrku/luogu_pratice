@@ -1,3 +1,10 @@
 {
-    "ROS2.distro": "humble"
+    "ROS2.distro": "humble",
+    "python.analysis.extraPaths": [
+        "/home/sakura/.kendryte/k230_canmv_stubs/957229d3e7a7d98c6e572b342c4210ec7241fd34"
+    ],
+    "python.analysis.stubPath": "/home/sakura/.kendryte/k230_canmv_pylance/12a7e8c1187d0f28/typings",
+    "python.analysis.diagnosticSeverityOverrides": {
+        "reportMissingModuleSource": "none"
+    }
 }
